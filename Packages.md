@@ -2,9 +2,9 @@
 
 The Azure IoT SDK for Node.js covers 2 types of applications:
 
-- Server-side applications (that manage devices or handle messages coming from devices for example)
-- Device-side applications (running on connected objects that send and receive data from your IoT hub)
-- Tools that can be used by the customer to explore features or diagnose issues when connecting to Azure IoT Hub.
+- **Server-side applications** (that manage devices or handle messages coming from devices for example)
+- **Device-side applications** (running on connected objects that send and receive data from your IoT hub)
+- **Tools** that can be used by the customer to explore features or diagnose issues when connecting to Azure IoT Hub.
 
 ## Common packages
 

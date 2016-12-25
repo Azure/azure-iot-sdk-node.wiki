@@ -11,7 +11,7 @@ The goal of the wiki is to provide long-form documents about specific topics in 
 
 # Implementation notes
 
-- [API Design Principles](API Design Principles.md)
-- [Packages, Tools, Dependencies and Versioning](Packages.md)
-- [Tests and code coverage](Tests.md)
-- [Ideas for future versions](Ideas.md)
+- [API Design Principles](API Design Principles)
+- [Packages, Tools, Dependencies and Versioning](Packages)
+- [Tests and code coverage](Tests)
+- [Ideas for future versions](Ideas)
