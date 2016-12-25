@@ -1,4 +1,4 @@
-# Welcome to the Azure IoT SDK for Node.js Wiki!
+**Welcome to the Azure IoT SDK for Node.js Wiki!**
 
 The goal of the wiki is to provide long-form documents about specific topics in the SDK: Share implementation notes and principles and inform users and contributors about the thought process of the maintainers.
 
@@ -10,6 +10,8 @@ The goal of the wiki is to provide long-form documents about specific topics in 
 - [Setting up your development environment](https://github.com/Azure/azure-iot-sdk-node/blob/master/doc/node-devbox-setup.md)
 
 # Implementation notes
-- API design principles
-- Tests and code coverage
-- Ideas for future versions
+
+- [API Design Principles](API Design Principles.md)
+- [Packages, Tools, Dependencies and Versioning](Packages.md)
+- [Tests and code coverage](Tests.md)
+- [Ideas for future versions](Ideas.md)
