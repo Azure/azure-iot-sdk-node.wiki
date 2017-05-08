@@ -1,12 +1,5 @@
 # Ideas, Projects and Future Versions
 
-## Migrating to Typescript
-
-When we started the SDK, [Typescript](http://www.typescriptlang.com) wasn't very popular, it was only a preview. We decided to wait until
-the project matures before adopting it. The current state of Typescript is stable and tooling has caught up. We are definitely considering
-migrating the whole SDK to Typescript: although it wouldn't change anything for the customer, it would provide us a lot more safety during
-development and would save us a lot of tests. We are definitely considering this.
-
 ## Using promises
 
 The current API form (nodebacks, or callbacks) works well but causes many levels of code nesting that are not exactly elegant.
@@ -20,4 +13,4 @@ approach for the future:
 ## Terminating compatibility for older versions of Node.js
 
 Currently the SDK is compatible with versions of Node.js all the way back to Node 0.10. That is because we want our SDK to
-work with all versions of node that can be found by default on devices such as Raspberry Pi, Intel Edison, BeagleBoards etc.
+work with all versions of node that can be found by default on devices such as Raspberry Pi, Intel Edison, BeagleBoards etc. This being said, Node 0.10 and 0.12 have been completely deprecated and some dependencies are dropping support for it so we cannot guarantee it'll stay that way. Node.js v4 and up should have no problem and we strongly encourage customers to install more a recent version. 
