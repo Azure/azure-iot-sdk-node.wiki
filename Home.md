@@ -11,7 +11,7 @@ The goal of the wiki is to provide long-form documents about specific topics in 
 # Working on the SDK code
 
 - [Setting up your development environment](https://github.com/Azure/azure-iot-sdk-node/blob/master/doc/node-devbox-setup.md)
-- [Our Typescript workflow](,./Typescript-workflow)
+- [Our Typescript workflow](../Typescript-workflow)
 - [Debugging](../Debugging)
 
 # Implementation notes
