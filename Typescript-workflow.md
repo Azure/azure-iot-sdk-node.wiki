@@ -60,4 +60,4 @@ $ npm -s run ci
 If all tests pass, code review/pull request and checking your stuff in are in order.
 
 ## Debugging typescript code
-This is all detailed [here](../Debugging.md)
+This is all detailed [here](../Debugging)
