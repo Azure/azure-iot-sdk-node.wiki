@@ -10,7 +10,7 @@ approach for the future:
 - if yes, use the callback function
 - if not, return a promise
 
-Please see [this page](./Promises.md) for more examples of using the current SDK implementation with promises.
+Please see [this page](./Promises) for more examples of using the current SDK implementation with promises.
 
 ## Terminating compatibility for older versions of Node.js
 
