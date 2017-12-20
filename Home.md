@@ -17,6 +17,7 @@ The goal of the wiki is to provide long-form documents about specific topics in 
 
 # Implementation notes
 
+- [Authentication Providers](./AuthenticationProviders)
 - [API Design Principles](./API-Design-Principles)
 - [Packages, Tools, Dependencies and Versioning](./Packages)
 - [Tests and code coverage](./Tests)
