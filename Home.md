@@ -5,8 +5,13 @@ The goal of the wiki is to provide long-form documents about specific topics in 
 # Looking for documentation?
 
 - [Azure IoT Hub documentation (not SDK-specific)](https://docs.microsoft.com/en-us/azure/iot-hub/)
-- [Azure IoT SDK for Node.js API reference](https://azure.github.io/azure-iot-sdk-node/)
+- [Device SDK API Docs (Node SDK)](https://docs.microsoft.com/en-us/javascript/api/azure-iot-device/)
+- [Service SDK API Docs (Node SDK)](https://docs.microsoft.com/en-us/javascript/api/azure-iothub/)
 - [Getting Started with Azure IoT Hub and the Node.js SDK](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-node-node-getstarted)
+
+# Troubleshooting
+
+- [Troubleshooting guide for devices](./Troubleshooting-Guide-Devices)
 
 # Working on the SDK code
 
@@ -17,6 +22,7 @@ The goal of the wiki is to provide long-form documents about specific topics in 
 
 # Implementation notes
 
+- [Connectivity and retries](./Connectivity-and-Retries)
 - [Authentication Providers](./AuthenticationProviders)
 - [API Design Principles](./API-Design-Principles)
 - [Packages, Tools, Dependencies and Versioning](./Packages)
@@ -24,4 +30,5 @@ The goal of the wiki is to provide long-form documents about specific topics in 
 - [Ideas for future versions](./Ideas)
 
 # Node-Red Support
+
 - [Node-Red support proposal](./NodeRedSupport)
