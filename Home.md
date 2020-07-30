@@ -28,7 +28,3 @@ The goal of the wiki is to provide long-form documents about specific topics in 
 - [Packages, Tools, Dependencies and Versioning](./Packages)
 - [Tests and code coverage](./Tests)
 - [Ideas for future versions](./Ideas)
-
-# Node-Red Support
-
-- [Node-Red support proposal](./NodeRedSupport)
